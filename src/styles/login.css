@@ -1,0 +1,66 @@
+body {
+  background: linear-gradient(135deg, #0c4bde, #020617);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-box {
+  width: 360px;
+  margin: 110px auto;
+  padding: 32px;
+  background: #020617;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(56, 189, 248, 0.3);
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 11px;
+  margin: 12px 0;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px solid #334155;
+  color: white;
+  outline: none;
+}
+
+.auth-box input::placeholder {
+  color: #94a3b8;
+}
+
+.auth-box input:focus {
+  border-color: #38bdf8;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 18px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button:hover {
+  background: #0ea5e9;
+}
+
+.auth-box p {
+  text-align: center;
+  margin-top: 15px;
+  color: #085cd2;
+}
+
+.auth-box a {
+  color: #31b4ec;
+  text-decoration: none;
+}
