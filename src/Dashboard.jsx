@@ -63,7 +63,7 @@ export default function Dashboard() {
             <h3>No todos added</h3>
             <p>Start by adding your first task 🚀</p>
           </div>
-        ) : (
+        ) :  (
           <div className="todo-list">
             {todos.map(todo => (
               <div className="todo-item" key={todo._id}>

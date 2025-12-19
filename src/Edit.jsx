@@ -26,7 +26,7 @@ function Edit() {
     } catch (error) {
       console.error("Error fetching todo:", error);
     }
-  };
+  } ;
 
   const update = async () => {
     try {

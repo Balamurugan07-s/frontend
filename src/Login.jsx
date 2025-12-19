@@ -20,7 +20,7 @@ export default function Login() {
       (userInput === savedUser.username || userInput === savedUser.email) &&
       password === savedUser.password;
 
-    if (isValidUser) {
+    if (isValidUser)  {
       localStorage.setItem("loggedIn", "true");
       navigate("/dashboard");
     } else {

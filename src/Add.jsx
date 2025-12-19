@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./styles/add.css";
 
-function Add() {
+function Add()  {
   const [text, setText] = useState("");
   const [deadline, setDeadline] = useState("");
   const [priority, setPriority] = useState("Low");

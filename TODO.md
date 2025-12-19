@@ -1,4 +1,0 @@
-- [x] Update Dashboard.jsx: Replace localStorage with fetch GET /api/todos, add loading state, update delete to DELETE /api/todos/:id, use _id as key, display priority
-- [ ] Update Add.jsx: Replace localStorage with POST /api/todos, add priority input field
-- [ ] Update Edit.jsx: Replace localStorage with GET /api/todos/:id and PUT /api/todos/:id, add priority field, use _id
-- [ ] Test the changes by running the app
